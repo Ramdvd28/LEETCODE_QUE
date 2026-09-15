@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
 ## Hash Table
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
 ## Math
@@ -35,4 +38,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
