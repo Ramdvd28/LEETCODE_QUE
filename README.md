@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2104-sum-of-subarray-ranges) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0007-reverse-integer) |
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Geometry
 |  |
 | ------- |
