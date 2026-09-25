@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0901-online-stock-span) |
 ## Array
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0146-lru-cache) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -102,4 +104,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
