@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
@@ -116,5 +118,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
