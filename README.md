@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
+| [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0735-asteroid-collision) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
+| [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
 |  |
@@ -121,9 +123,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0860-lemonade-change) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Sorting
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
