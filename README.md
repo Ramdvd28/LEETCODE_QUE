@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0678-valid-parenthesis-string) |
 ## Backtracking
 |  |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0678-valid-parenthesis-string) |
 ## Prefix Sum
 |  |
