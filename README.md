@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0135-candy](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0135-candy) |
+| [0137-single-number-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0102-binary-tree-level-order-traversal) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0137-single-number-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
