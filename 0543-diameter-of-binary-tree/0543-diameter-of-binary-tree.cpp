@@ -14,7 +14,7 @@ public:
 
     int diameterOfBinaryTree(TreeNode* root) {
         int diameter = 0;
-        diameterh(root, diameter);  // Pass the variable
+        diameterh(root, diameter);  
         return diameter;
     }
 };
