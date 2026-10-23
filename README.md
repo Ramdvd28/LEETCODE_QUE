@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
+| [0946-validate-stack-sequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0946-validate-stack-sequences) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2104-sum-of-subarray-ranges) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
+| [0946-validate-stack-sequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0946-validate-stack-sequences) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0844-backspace-string-compare) |
+| [0946-validate-stack-sequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0946-validate-stack-sequences) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
