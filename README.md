@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 ## Data Stream
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0662-maximum-width-of-binary-tree) |
@@ -380,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0572-subtree-of-another-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
