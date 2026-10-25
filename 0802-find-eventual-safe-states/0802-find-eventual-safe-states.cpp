@@ -1,39 +1,44 @@
+
 class Solution {
 public:
     vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
-        int v=graph.size();
-        vector<int> vis(v,0);
-        vector<int> pathvis(v,0);
-        vector<int> check(v,0);
-        vector<int> safenodes;
-        for(int i=0;i<v;i++){
-            if(!vis[i]){
-                dfs(i,graph,vis,pathvis,check);
+        int V = graph.size();
+
+        vector<vector<int>> adj(V);
+        vector<int> indegree(V, 0);
+
+        for (int i = 0; i < V; i++) {
+            for (auto it : graph[i]) {
+                adj[it].push_back(i);
+                indegree[i]++;
             }
         }
-        for(int i=0;i<v;i++){
-            if(check[i]==1) safenodes.push_back(i);
+
+        queue<int> q;
+        for (int i = 0; i < V; i++) {
+            if (indegree[i] == 0) {
+                q.push(i);
+            }
         }
-        return safenodes;
-    }
-    bool dfs(int node,vector<vector<int>>& graph,vector<int>& vis,vector<int>& pathvis,vector<int>& check){
-        vis[node]=1;
-        pathvis[node]=1;
-        check[node]=0;
-        for(auto it:graph[node]){
-            if(!vis[it]){
-                if(dfs(it,graph,vis,pathvis,check)==true){
-                    check[node]=0;
-                    return true;
+
+        vector<int> safe;
+
+        while (!q.empty()) {
+            int node = q.front();
+            q.pop();
+
+            safe.push_back(node);
+
+            for (auto it : adj[node]) {
+                indegree[it]--;
+
+                if (indegree[it] == 0) {
+                    q.push(it);
                 }
             }
-            else if(pathvis[it]){
-                check[node]=0;
-                return true;
-            }
         }
-        check[node]=1;
-        pathvis[node]=0;
-        return false;
+
+        sort(safe.begin(), safe.end());
+        return safe;
     }
 };
