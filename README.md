@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0946-validate-stack-sequences) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2073-time-needed-to-buy-tickets) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 ## Data Stream
 |  |
 | ------- |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0993-cousins-in-binary-tree) |
+| [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0993-cousins-in-binary-tree) |
+| [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -388,4 +392,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 <!---LeetCode Topics End-->
