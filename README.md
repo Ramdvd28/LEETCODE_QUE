@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Data Stream
 |  |
 | ------- |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0993-cousins-in-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
 | ------- |
@@ -365,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -423,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
 | ------- |
