@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0542-01-matrix) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0007-reverse-integer) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Geometry
