@@ -1,37 +1,44 @@
-class Solution {
-private:
-    void dfs(int node, vector<vector<int>>& adjLs, vector<int>& vis) {
-        vis[node] = 1;
 
-        for (auto it : adjLs[node]) {
-            if (!vis[it]) {
-                dfs(it, adjLs, vis);
-            }
+class Solution {
+public:
+    int findUPar(int node, vector<int>& parent) {
+        if (node == parent[node])
+            return node;
+
+        return parent[node] = findUPar(parent[node], parent);
+    }
+
+    void unionSet(int u, int v, vector<int>& parent) {
+        int ulp_u = findUPar(u, parent);
+        int ulp_v = findUPar(v, parent);
+
+        if (ulp_u != ulp_v) {
+            parent[ulp_v] = ulp_u;
         }
     }
 
-public:
     int findCircleNum(vector<vector<int>>& isConnected) {
-        int V = isConnected.size();
+        int n = isConnected.size();
 
-        vector<vector<int>> adjLs(V);
+        vector<int> parent(n);
 
-        for (int i = 0; i < V; i++) {
-            for (int j = 0; j < V; j++) {
-                if (isConnected[i][j] == 1 && i != j) {
-                    adjLs[i].push_back(j);
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                if (isConnected[i][j] == 1) {
+                    unionSet(i, j, parent);
                 }
             }
         }
 
-        vector<int> vis(V, 0);
         int cnt = 0;
 
-        for (int i = 0; i < V; i++) {
-            if (!vis[i]) {
+        for (int i = 0; i < n; i++) {
+            if (findUPar(i, parent) == i)
                 cnt++;
-                dfs(i, adjLs, vis);
-            }
         }
 
         return cnt;
