@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2073-time-needed-to-buy-tickets) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0844-backspace-string-compare](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0844-backspace-string-compare) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Dynamic Programming
 |  |
@@ -222,12 +224,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0721-accounts-merge) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## String
