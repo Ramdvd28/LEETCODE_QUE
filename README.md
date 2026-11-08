@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0007-reverse-integer) |
+| [0070-climbing-stairs](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
@@ -515,4 +517,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
