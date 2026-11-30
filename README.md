@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0115-distinct-subsequences) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0032-longest-valid-parentheses) |
+| [0072-edit-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0115-distinct-subsequences) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0297-serialize-and-deserialize-binary-tree) |
