@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Monotonic Stack
 |  |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0844-backspace-string-compare](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0844-backspace-string-compare) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0907-sum-of-subarray-minimums](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1092-shortest-common-supersequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1463-cherry-pickup-ii) |
@@ -285,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0721-accounts-merge) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -307,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0721-accounts-merge) |
 | [0844-backspace-string-compare](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1092-shortest-common-supersequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
