@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
 | [3360-stone-removal-game](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Geometry
 |  |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -296,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
