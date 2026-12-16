@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1463-cherry-pickup-ii) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0931-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1092-shortest-common-supersequence) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1463-cherry-pickup-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1254-number-of-closed-islands) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1463-cherry-pickup-ii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Data Stream
