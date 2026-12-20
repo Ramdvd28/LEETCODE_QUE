@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
+| [0525-contiguous-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0146-lru-cache) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0496-next-greater-element-i) |
+| [0525-contiguous-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0525-contiguous-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0525-contiguous-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
