@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0860-lemonade-change](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0860-lemonade-change) |
+| [2027-minimum-moves-to-convert-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2027-minimum-moves-to-convert-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1092-shortest-common-supersequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1844-replace-all-digits-with-characters) |
+| [2027-minimum-moves-to-convert-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2027-minimum-moves-to-convert-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
