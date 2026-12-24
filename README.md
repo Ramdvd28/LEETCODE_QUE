@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0931-minimum-falling-path-sum) |
 | [0946-validate-stack-sequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0946-validate-stack-sequences) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Monotonic Stack
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0525-contiguous-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0525-contiguous-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1588-sum-of-all-odd-length-subarrays) |
