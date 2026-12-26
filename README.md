@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0542-01-matrix) |
+| [0643-maximum-average-subarray-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0643-maximum-average-subarray-i) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0721-accounts-merge) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0424-longest-repeating-character-replacement) |
+| [0643-maximum-average-subarray-i](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
