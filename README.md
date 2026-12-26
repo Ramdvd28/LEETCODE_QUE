@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1004-max-consecutive-ones-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1092-shortest-common-supersequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1844-replace-all-digits-with-characters) |
 | [2027-minimum-moves-to-convert-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2027-minimum-moves-to-convert-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
