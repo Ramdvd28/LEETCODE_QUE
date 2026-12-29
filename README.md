@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0168-excel-sheet-column-title) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0836-rectangle-overlap) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0115-distinct-subsequences) |
+| [0168-excel-sheet-column-title](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0168-excel-sheet-column-title) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0516-longest-palindromic-subsequence) |
