@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1552-magnetic-force-between-two-balls) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2104-sum-of-subarray-ranges) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1048-longest-string-chain) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/1844-replace-all-digits-with-characters) |
 | [2027-minimum-moves-to-convert-string](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2027-minimum-moves-to-convert-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/3894-traffic-signal-color) |
@@ -651,4 +654,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ramdvd28/LEETCODE_QUE/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
