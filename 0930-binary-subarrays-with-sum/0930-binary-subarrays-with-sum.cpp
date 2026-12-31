@@ -1,25 +1,25 @@
 class Solution {
 public:
-    int atMost(vector<int>& nums, int goal) {
-        if (goal < 0) return 0;
+    int atmost(vector<int>& nums,int goal){
+        if(goal<0) return 0;
 
-        int l = 0, sum = 0, cnt = 0;
+        int n=nums.size();
+        int i=0,ans=0,cnt=0;
 
-        for (int r = 0; r < nums.size(); r++) {
-            sum += nums[r];
+        for(int j=0;j<n;j++){
+            ans+=nums[j];
 
-            while (sum > goal) {
-                sum -= nums[l];
-                l++;
+            while(ans>goal){
+                ans-=nums[i];
+                i++;
             }
 
-            cnt += (r - l + 1);
+            cnt+=j-i+1;
         }
-
         return cnt;
     }
 
     int numSubarraysWithSum(vector<int>& nums, int goal) {
-        return atMost(nums, goal) - atMost(nums, goal - 1);
+        return atmost(nums,goal)-atmost(nums,goal-1);
     }
 };
