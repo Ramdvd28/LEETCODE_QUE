@@ -1,23 +1,17 @@
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        vector<int> freq(26, 0);
-
-        int l = 0, maxFreq = 0, ans = 0;
-
-        for (int r = 0; r < s.size(); r++) {
-            freq[s[r] - 'A']++;
-
-            maxFreq = max(maxFreq, freq[s[r] - 'A']);
-
-            if ((r - l + 1) - maxFreq > k) {
-                freq[s[l] - 'A']--;
-                l++;
+        int n=s.size(),replacement=0,i=0,ans=0,maxfreq=0;
+        unordered_map<char,int> mp;
+        for(int j=0;j<n;j++){
+            mp[s[j]]++;
+            maxfreq=max(maxfreq,mp[s[j]]);
+            while((j-i+1)-maxfreq>k){
+                mp[s[i]]--;
+                i++;
             }
-
-            ans = max(ans, r - l + 1);
+            ans=max(ans,j-i+1);
         }
-
         return ans;
     }
 };
