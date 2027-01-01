@@ -1,18 +1,22 @@
 class Solution {
 public:
     int longestSubarray(vector<int>& nums, int limit) {
-        multiset<int> ms;
-        int n=nums.size(), i=0, ans=0;
+        deque<int> maxdq;
+        deque<int> mindq;
+        int n=nums.size(),ans=0,j=0;
+        for(int i=0;i<n;i++){
+            while(!maxdq.empty() && nums[i]>=nums[maxdq.back()]) maxdq.pop_back();
+            maxdq.push_back(i);
 
-        for(int j=0;j<n;j++){
-            ms.insert(nums[j]);
+            while(!mindq.empty() && nums[i]<=nums[mindq.back()]) mindq.pop_back();
+            mindq.push_back(i);
 
-            while(*ms.rbegin()-*ms.begin()>limit){
-                ms.erase(ms.find(nums[i]));
-                i++;
+            while(nums[maxdq.front()]-nums[mindq.front()]>limit){
+                if(j==maxdq.front()) maxdq.pop_front();
+                if(j==mindq.front()) mindq.pop_front();
+                j++;
             }
-
-            ans=max(ans,j-i+1);
+            ans=max(ans,i-j+1);
         }
         return ans;
     }
